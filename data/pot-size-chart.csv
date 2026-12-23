@@ -1,0 +1,12 @@
+pot_width_in,soil_gallons,crops_that_fit,crops_new_at_this_size,evidence_volume,evidence_fit
+4,0.125,0,,published (NC State Extension),reasoned (Food Garden Data minimum container)
+6,0.375,0,,published (NC State Extension),reasoned (Food Garden Data minimum container)
+8,1.5,7,Lettuce; Radish; Arugula; Mizuna; Claytonia; Chives; Thyme,published (NC State Extension),reasoned (Food Garden Data minimum container)
+10,2.5,20,Onion; Garlic; Spinach; Bok Choy; Cutting Chicory; Basil; Parsley; Cilantro; Mint; Oregano; Dill; Tarragon; Strawberry,published (NC State Extension),reasoned (Food Garden Data minimum container)
+12,3.5,35,Bush Bean; Carrot; Hot Pepper; English Peas; Snap Peas; Beet; Kale; Swiss Chard; Mustard Greens; Kohlrabi; Radicchio; Belgian Endive; Vegetable Amaranth; Rosemary; Sage,published (NC State Extension),reasoned (Food Garden Data minimum container)
+14,4.5,35,,published (NC State Extension),reasoned (Food Garden Data minimum container)
+16,5.5,46,Cucumber; Sweet Pepper; Pole Bean; Broccoli; Cabbage; Cauliflower; Eggplant; Okra; Southern Peas; Collard Greens; Shiitake Mushroom,published (NC State Extension),reasoned (Food Garden Data minimum container)
+20,7.0,47,Tomato,published (NC State Extension),reasoned (Food Garden Data minimum container)
+24,9.0,47,,published (NC State Extension),reasoned (Food Garden Data minimum container)
+30,18.0,63,Summer Squash; Zucchini; Potato; Sweet Corn; Sweet Potato; Cantaloupe; Winter Squash; Blueberry; Raspberry; Blackberry; Dwarf Cherry (Nanking/Bush); Asparagus; Rhubarb; Horseradish; Jerusalem Artichoke; Globe Artichoke,published (NC State Extension),reasoned (Food Garden Data minimum container)
+36,24.0,68,Watermelon; Fig (Dwarf); Dwarf Citrus (Meyer Lemon); Dwarf Apple; Dwarf Peach,published (NC State Extension),reasoned (Food Garden Data minimum container)
