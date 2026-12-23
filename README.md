@@ -32,6 +32,14 @@ Published by [Food Garden Data](https://foodgardendata.com/). Full guide with a 
 
 [Pot size calculator](https://foodgardendata.com/tools/pot-size/)
 
+## License and credit
+
+Food Garden Data's work in this dataset is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). You can share and adapt it, including commercially, if you give credit, link to the license and say if you made changes. The license does not cover the original NC State Extension figures or other third-party material.
+
+Suggested credit:
+
+> Vegetable Pot Size Data by [Food Garden Data](https://foodgardendata.com/blog/container-gardening-pots/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
 ## Corrections
 
 Found an error? Open an issue here or use the [contact page](https://foodgardendata.com/contact/).
