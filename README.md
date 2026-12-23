@@ -40,6 +40,10 @@ Suggested credit:
 
 > Vegetable Pot Size Data by [Food Garden Data](https://foodgardendata.com/blog/container-gardening-pots/), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
+## Cite this dataset
+
+> Food Garden Data (2026). Vegetable Pot Size Data (Version 1.0) [Data set]. Zenodo. https://doi.org/10.5281/zenodo.25579100
+
 ## Corrections
 
 Found an error? Open an issue here or use the [contact page](https://foodgardendata.com/contact/).
